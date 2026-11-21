@@ -190,7 +190,19 @@ h1, h2, h3, h4, h5, h6 {
 #hero {
   width: 100%;
   height: 100vh;
-  background: #040b14 url("../img/portfolio%20wallpaper.png") right center/cover fixed no-repeat;
+  background: #040b14 url("../img/portfolio%20wallpaper.png") center center/cover scroll no-repeat;
+}
+/* Laptop/desktop: hero starts right of the 300px sidebar so the whole
+   wallpaper fits the visible frame instead of hiding behind the sidebar */
+@media (min-width: 1200px) {
+  #hero {
+    margin-left: 300px;
+    width: calc(100% - 300px);
+  }
+  #hero h1,
+  #hero p {
+    padding-left: 0 !important;
+  }
 }
   /* Removed dark overlay as requested to keep it bright/white */
 #hero .hero-container {
@@ -1240,6 +1252,97 @@ p.breakBefore{margin-top:2em;}
 /* Hide the old dot from the original template */
 .central-timeline .resume-item::before {
   display: none;
+}
+
+/* --- Company enclosure: one background box per employer --- */
+.company-block {
+  background: linear-gradient(180deg, #f3f8fd 0%, #eef4fb 100%);
+  border: 1px solid #d6e4f3;
+  border-radius: 16px;
+  padding: 28px 28px 36px;
+  margin-bottom: 48px;
+}
+
+.company-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 20px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid #d6e4f3;
+}
+
+.company-logo {
+  flex: 0 0 auto;
+  min-width: 52px;
+  height: 52px;
+  padding: 0 10px;
+  border-radius: 12px;
+  background: #1f5297;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.company-info {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.company-info h3 {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #1f5297;
+}
+
+.company-meta {
+  margin: 4px 0 0;
+  font-size: 0.9rem;
+  color: #5b6b7d;
+}
+
+.company-dates {
+  flex: 0 0 auto;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1f5297;
+  background: #fff;
+  border: 1px solid #d6e4f3;
+  border-radius: 999px;
+  padding: 6px 14px;
+  white-space: nowrap;
+}
+
+/* Last card inside a company box needs no bottom gap */
+.company-block .timeline-row:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 991px) {
+  .company-block {
+    padding: 20px 14px 24px;
+    border-radius: 12px;
+    margin-bottom: 32px;
+  }
+}
+
+@media (max-width: 576px) {
+  .company-header {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .company-dates {
+    order: 3;
+    width: 100%;
+    text-align: center;
+  }
+  .company-info h3 {
+    font-size: 1.15rem;
+  }
 }
 
 /* Image styling to ensure they fit well */
