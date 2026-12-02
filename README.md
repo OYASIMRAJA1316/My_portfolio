@@ -3,7 +3,7 @@
 Welcome to the source code of my personal portfolio website! This repository contains the full HTML, CSS, and JavaScript source for my professional portfolio, highlighting my experience, technical skills, and projects in the field of AI, Robotics, and Sim-to-Real development.
 
 ## 🚀 Live Demo
-*(Your GitHub Pages URL will go here once deployed, e.g., https://oyasimraja1316.github.io/My_portfolio/)*
+*(Your GitHub Pages URL will go here once deployed, e.g., https://oyasimraja1316.github.io/My_portfolio/nopoint/)*
 
 ## 🛠️ Technologies Used
 - **HTML5 & CSS3**
