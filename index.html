@@ -848,6 +848,28 @@
             </div>
           </div>
 
+          <!-- ======= PROJECT 8 ======= -->
+          <div class="col-lg-4 col-md-6 portfolio-item filter-aiml filter-llm">
+            <div class="portfolio-wrap">
+              <div style="position: relative; width: 100%; padding-top: 60%; overflow: hidden;">
+                <iframe
+                  src="https://www.youtube.com/embed/HDcf7mH4Fmg?autoplay=1&mute=1&loop=1&playlist=HDcf7mH4Fmg&controls=0"
+                  loading="lazy"
+                  style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; pointer-events: none;"
+                  allow="autoplay" allowfullscreen></iframe>
+                <a href="#" data-bs-toggle="modal" data-bs-target="#projectModal8" aria-label="Open R.TechnoSprint details"
+                  style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; display: block; z-index: 10;"></a>
+              </div>
+              <div class="portfolio-links">
+                <a href="#" data-bs-toggle="modal" data-bs-target="#projectModal8"><i
+                    class="bx bx-link-external"></i></a>
+              </div>
+              <p align="center"><b>R.TechnoSprint: AI Tech-News Desktop App</b><br><i>A Linux desktop app that collects
+                  the latest papers, news and repos in Robotics, Physical AI and AI, groups them into topics, and
+                  explains any article in plain words.</i></p>
+            </div>
+          </div>
+
         </div>
 
       </div>
@@ -1220,6 +1242,71 @@
       </div>
     </div>
 
+    <!-- Modal 8 -->
+    <div class="modal fade" id="projectModal8" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content blog-card-modal">
+          <div class="modal-header border-0">
+            <h5 class="modal-title fw-bold fs-3">R.TechnoSprint: AI Tech-News Desktop App</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <div class="modal-media-container mb-4 ratio ratio-16x9 shadow rounded overflow-hidden">
+              <iframe src="https://www.youtube.com/embed/HDcf7mH4Fmg" title="R.TechnoSprint: AI Tech-News Desktop App"
+                loading="lazy" allowfullscreen style="width: 100%; height: 100%; border: 0;"></iframe>
+            </div>
+            <h4 class="fw-bold text-primary mb-3"><i class="bx bx-target-lock"></i> Description</h4>
+            <p class="text-muted">Every week brings hundreds of new papers, blog posts, news stories and code projects,
+              far more than anyone can read, and most news apps either dump everything into one long list or sit
+              behind a subscription. R.TechnoSprint is a free, open-source Linux desktop app that does the sorting for
+              you. It collects the latest items from trusted sources such as arXiv, Hugging Face, IEEE Spectrum, The
+              Robot Report, NVIDIA, DeepMind, OpenAI, GitHub and Hacker News, groups them into your fields and
+              technology topics (Robotics, Physical AI and AI by default), shows what is new since your last visit,
+              and explains any article in plain words with one click.</p>
+
+            <h4 class="fw-bold text-success mb-3 mt-4"><i class="bx bx-check-circle"></i> Feature Breakdown</h4>
+            <ul class="text-muted" style="font-size: 1.1rem; line-height: 1.8;">
+              <li><b>What's New at a Glance:</b> The Updates page highlights topics that appeared since your last
+                visit, top stories, and a history of every refresh.</li>
+              <li><b>Topics, Timeline &amp; Topic Map:</b> One card per technology, a timeline of which topics were busy
+                on which days, and a map of how technologies connect.</li>
+              <li><b>One-Click AI Explainer:</b> Opens the article and writes a structured explainer: what it is, key
+                points, why it matters, who it helps, how to try it, links and limitations.</li>
+              <li><b>Smart Feed:</b> Search and filter by source, topic, date and importance; duplicate stories from
+                several sites are merged into one article with "+N sources".</li>
+              <li><b>My Bucket:</b> A personal reading list for articles worth keeping; everything else is cleaned up
+                automatically after 60 days.</li>
+              <li><b>Your Own Fields &amp; Sources:</b> Up to 8 custom fields, a visual source map, and AI-assisted
+                source discovery that checks every link before adding it.</li>
+              <li><b>"For You" Recommendations:</b> Learns from 👍/👎, saved and explained articles to score every
+                article 0–100 with a short reason, all on-device with no AI cost.</li>
+              <li><b>Privacy First:</b> All data stays on your own computer, with no account and no cloud sync.</li>
+            </ul>
+
+            <h4 class="fw-bold text-info mb-3 mt-4"><i class="bx bx-cog"></i> Technical Architecture</h4>
+            <ul class="text-muted" style="font-size: 1.1rem; line-height: 1.8;">
+              <li><b>Desktop Stack:</b> Built with Tauri: a Rust core with a web front end, shipped as .deb, .rpm and
+                AppImage packages.</li>
+              <li><b>Pluggable LLM Providers:</b> Works with Claude, Gemini, Groq, DeepSeek, or any local
+                OpenAI-compatible model (Ollama / LM Studio, e.g. Qwen) for fully private, zero-cost use.</li>
+              <li><b>Three Grouping Modes:</b> Fast (on-device embeddinggemma embeddings, ~100 articles in ~10 s),
+                Hybrid (embeddings plus LLM review of the least certain ~30%), and full AI grouping.</li>
+              <li><b>Explainer Pipeline:</b> Fetches and reads the source page, then generates a cached structured
+                summary, so reopening an explainer is instant and free.</li>
+              <li><b>Local Preference Model:</b> Personal relevance scoring computed on-device from user feedback,
+                with built-in cost tracking per AI provider.</li>
+            </ul>
+            <p class="text-muted mt-3"><b>Technologies:</b> Rust &bull; Tauri &bull; LLMs &bull; Ollama &bull;
+              Embeddings &bull; Claude / Gemini / Groq / DeepSeek APIs &bull; Linux Packaging</p>
+          </div>
+          <div class="modal-footer border-0">
+            <a href="https://github.com/OYASIMRAJA1316/R.TechnoSprint" target="_blank" rel="noopener"
+              class="btn btn-outline-dark"><i class="bx bxl-github"></i> View Code</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
   </main><!-- End #main -->
 
   <!-- ======= Footer ======= -->
@@ -1247,7 +1334,7 @@
   <script src="assets/vendor/php-email-form/validate.js"></script>
 
   <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js?v=2"></script>
 
 </body>
 
