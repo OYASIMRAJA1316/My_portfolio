@@ -1644,3 +1644,10 @@ p.breakBefore{margin-top:2em;}
   object-fit: cover;
   max-height: 250px;
 }
+/* Paired timeline rows: two text cards side by side, equal height, no empty half */
+.timeline-row.timeline-pair {
+  align-items: stretch;
+}
+.timeline-row.timeline-pair .resume-item {
+  height: 100%;
+}
